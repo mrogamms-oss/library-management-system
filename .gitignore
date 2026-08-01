@@ -1,0 +1,4 @@
+library_system_record.json
+__pycache__/
+*.pyc
+.venv/
